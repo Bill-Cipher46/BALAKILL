@@ -1,0 +1,12 @@
+{
+    "id": "BALAKILL",
+    "name": "BALAKILL",
+    "author": ["Bill Cipher"],
+    "description": "Adding Ultrakill themed jokers and potentially more into balatro.",
+    "prefix": "bk",
+    "main_file": "BALAKILL.lua",
+    "badge_colour": "d10000",
+    "dependencies": [
+		"Steamodded (>=1.0.0~BETA-0827c)"
+	]
+}
